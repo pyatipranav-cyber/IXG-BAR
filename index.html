@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>IXG Kitchen & Bar, Tilakwadi, Belagavi | Rooftop restaurant and bar</title>
+<meta name="description" content="North Indian, Chinese and Mughlai food, a full bar and open-air tables on the 4th floor of Meenaxi Plaza, Khanapur Road, Tilakwadi, Belagavi. Request a table online.">
+<meta name="theme-color" content="#0C3B2E">
+<meta property="og:title" content="IXG Kitchen & Bar, Belagavi">
+<meta property="og:description" content="Fourth floor. First round. Food, drinks and open-air tables above Khanapur Road.">
+<meta property="og:type" content="restaurant">
+<meta property="og:image" content="/share.jpg">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="preload" href="/shrikhand.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":["Restaurant","BarOrPub"],"name":"IXG Kitchen & Bar","telephone":"+917829029405","servesCuisine":["North Indian","Chinese","Mughlai"],"address":{"@type":"PostalAddress","streetAddress":"4th Floor, Meenaxi Plaza, above Domino's Pizza, Khanapur Road, Tilakwadi","addressLocality":"Belagavi","addressRegion":"Karnataka","postalCode":"590006","addressCountry":"IN"},"geo":{"@type":"GeoCoordinates","latitude":15.836253,"longitude":74.5065053},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"11:00","closes":"15:30"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"19:00","closes":"23:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"11:00","closes":"23:00"}],"sameAs":["https://www.instagram.com/ixg.restaurant/","https://www.facebook.com/ixgkandb"],"acceptsReservations":"True"}
+</script>
+</head>
+<body>
+<a class="skip" href="#menu">Skip to the menu</a>
+<p class="notice" id="notice" hidden></p>
+
+<header class="bar">
+  <a class="logo" href="#top" aria-label="IXG Kitchen & Bar, home">IXG</a>
+  <nav aria-label="Main">
+    <a href="#menu">Menu</a>
+    <a href="#floors">The place</a>
+    <a href="#guests">Guests</a>
+    <a href="#visit">Find us</a>
+  </nav>
+  <a class="btn btn-foam" href="#book">Book a table<span class="count" hidden></span></a>
+</header>
+
+<main>
+<section class="pint" id="top" aria-label="Welcome">
+  <canvas id="beer" aria-hidden="true"></canvas>
+  <div class="pint-layer light"><div class="pint-copy">
+    <h1>Fourth floor.<br>First round.</h1>
+    <p>North Indian, Chinese and Mughlai food, a full bar and open-air tables above Khanapur Road, Tilakwadi.</p>
+  </div></div>
+  <div class="pint-layer dark" aria-hidden="true"><div class="pint-copy">
+    <p class="h1">Fourth floor.<br>First round.</p>
+    <p>North Indian, Chinese and Mughlai food, a full bar and open-air tables above Khanapur Road, Tilakwadi.</p>
+  </div></div>
+  <div class="pint-actions">
+    <a class="btn btn-green" href="#book">Book a table</a>
+    <a class="btn btn-foam" href="#menu">See the menu</a>
+    <button class="btn btn-line" id="pour" type="button">Pour another</button>
+    <p class="status" id="status" role="status"></p>
+  </div>
+</section>
+
+<section class="menu" id="menu" aria-labelledby="menu-h">
+  <div class="menu-side">
+    <h2 id="menu-h">What's on the table</h2>
+    <p>Tap a plate to add it to your list. We'll see it with your table request.</p>
+    <div class="cats" id="cats" role="group" aria-label="Menu sections"></div>
+    <div class="tools">
+      <label class="search"><span class="vh">Search the menu</span><input id="q" type="search" placeholder="Search dishes" autocomplete="off"></label>
+      <label class="switch"><input id="veg" type="checkbox" role="switch"><span class="track" aria-hidden="true"></span>Veg only</label>
+    </div>
+  </div>
+  <div class="menu-main">
+    <div class="gate" id="gate" hidden>
+      <h3>The bar list is for guests aged 21 and over</h3>
+      <p>That is the legal drinking age in Karnataka. Please carry ID.</p>
+      <div class="row"><button class="btn btn-amber" id="of-age" type="button">I'm 21 or older</button><button class="btn btn-line-foam" id="under-age" type="button">Show me mocktails</button></div>
+    </div>
+    <ul class="plates" id="plates"></ul>
+    <p class="empty" id="empty" hidden></p>
+    <p class="also">Guests also ask for <b>Corn Basket</b>, <b>Crispy Veg Tulips</b>, <b>Mushroom Baby Corn Jalfrezi</b>, <b>Lemon Coriander Soup</b> and <b>Wonton Soup</b>.</p>
+    <p class="small" id="price-note">Prices are on the menu at your table. <span class="sample-note">Dish photos are serving suggestions.</span></p>
+  </div>
+</section>
+
+<section class="floors" id="floors" aria-labelledby="floors-h">
+  <div class="floors-copy">
+    <h2 id="floors-h">Take the lift</h2>
+    <div id="floor-text" aria-live="polite">
+      <h3 id="floor-name"></h3>
+      <p id="floor-desc"></p>
+      <a class="btn btn-green" id="floor-cta" href="#book"></a>
+    </div>
+  </div>
+  <div class="lift">
+    <div class="lift-display" aria-hidden="true"><span id="floor-num">4</span></div>
+    <div class="shaft" id="shaft">
+      <div class="view" id="view"></div>
+      <div class="door left"></div><div class="door right"></div>
+    </div>
+    <div class="panel" role="group" aria-label="Choose a floor">
+      <button type="button" data-floor="R" aria-label="Open-air tables">R</button>
+      <button type="button" data-floor="4" aria-label="Fourth floor dining room and bar">4</button>
+      <button type="button" data-floor="G" aria-label="Ground floor, Khanapur Road">G</button>
+    </div>
+  </div>
+</section>
+
+<section class="guests" id="guests" aria-labelledby="guests-h">
+  <h2 id="guests-h">How full is the glass?</h2>
+  <div class="mugs">
+    <a class="mug" href="https://www.zomato.com/belgaum/ixg-kitchen-bar-belgaum-locality/reviews" target="_blank" rel="noopener" data-score="4.6">
+      <span class="mug-art" aria-hidden="true"></span>
+      <span><b>4.6 out of 5</b> on Zomato dining, from 612 ratings. <u>Read them</u></span>
+    </a>
+    <a class="mug" href="https://maps.google.com/maps?cid=2857452198529844525" target="_blank" rel="noopener" data-score="4">
+      <span class="mug-art" aria-hidden="true"></span>
+      <span><b>4.0 out of 5</b> on Google, from 1,388 ratings. <u>Read them</u></span>
+    </a>
+  </div>
+  <div class="said">
+    <blockquote>“Beautiful Rooftop experience in Belgaum!”<footer>From a guest's online review</footer></blockquote>
+    <dl>
+      <div><dt>The open air</dt><dd>Guests bring up the rooftop again and again.</dd></div>
+      <div><dt>The starters</dt><dd>Garlic mushrooms, chilli chicken and kebabs come up again and again.</dd></div>
+      <div><dt>The mocktails</dt><dd>A favourite in guest reviews.</dd></div>
+      <div><dt>The crowd</dt><dd>Friends, couples and families. There is a separate family section.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="book" id="book" aria-labelledby="book-h">
+  <div class="book-in">
+    <form id="form" novalidate>
+      <h2 id="book-h">Get a table</h2>
+      <p class="off" id="off" hidden></p>
+      <fieldset>
+        <legend>Which day?</legend>
+        <div class="days" id="days"></div>
+      </fieldset>
+      <fieldset>
+        <legend>What time?</legend>
+        <div class="times" id="times"></div>
+      </fieldset>
+      <div class="two">
+        <fieldset>
+          <legend>How many of you?</legend>
+          <div class="step"><button type="button" id="less" aria-label="One guest fewer">−</button><output id="guests-n" aria-live="polite">2</output><button type="button" id="more" aria-label="One guest more">+</button></div>
+        </fieldset>
+        <label>Where would you like to sit?
+          <select id="area"><option>No preference</option><option>Indoor, air-conditioned</option><option>Family section</option><option>Open-air seating</option></select>
+        </label>
+      </div>
+      <div class="two">
+        <label>Your name<input id="name" autocomplete="name" maxlength="60" required></label>
+        <label>Mobile number<input id="phone" type="tel" inputmode="tel" autocomplete="tel-national" maxlength="16" required></label>
+      </div>
+      <label>Anything we should know? <span class="opt">Optional</span><textarea id="note" rows="2" maxlength="300" placeholder="Birthday, high chair, allergy"></textarea></label>
+      <label class="trap" aria-hidden="true">Website<input id="website" tabindex="-1" autocomplete="off"></label>
+      <p class="err" id="err" role="alert"></p>
+      <button class="btn btn-amber big" id="send" type="submit">Request this table</button>
+      <p class="small">We use your number only for this booking and delete it after 90 days.</p>
+    </form>
+    <aside class="slip-wrap" aria-label="Your table slip">
+      <div class="slip" id="slip">
+        <p class="slip-top">IXG</p>
+        <p class="slip-sub">Meenaxi Plaza, 4th floor</p>
+        <dl>
+          <div><dt>Day</dt><dd id="s-day"></dd></div>
+          <div><dt>Time</dt><dd id="s-time"></dd></div>
+          <div><dt>Guests</dt><dd id="s-guests"></dd></div>
+          <div><dt>Seating</dt><dd id="s-area"></dd></div>
+        </dl>
+        <p class="slip-h">Your list</p>
+        <ul id="s-dishes"></ul>
+        <p class="stamp" id="stamp">Not sent yet</p>
+      </div>
+      <div id="done" class="done" tabindex="-1" hidden></div>
+    </aside>
+  </div>
+</section>
+
+<section class="visit" id="visit" aria-labelledby="visit-h">
+  <div>
+    <h2 id="visit-h">Above Domino's, on Khanapur Road</h2>
+    <address>IXG Kitchen & Bar<br>4th Floor, Meenaxi Plaza<br>Khanapur Road, Tilakwadi<br>Belagavi 590006</address>
+    <p>Parking is on the street, so give yourself a few extra minutes on busy evenings.</p>
+    <div class="row">
+      <a class="btn btn-green" href="https://www.google.com/maps/dir/?api=1&destination=15.836253,74.5065053" target="_blank" rel="noopener">Get directions</a>
+      <a class="btn btn-line" data-call href="tel:+917829029405">Call us</a>
+      <a class="btn btn-line" data-wa hidden target="_blank" rel="noopener">WhatsApp us</a>
+    </div>
+  </div>
+  <table class="hours"><caption>Opening hours</caption><tbody id="hours"></tbody></table>
+</section>
+</main>
+
+<footer class="foot">
+  <p class="foot-logo">IXG</p>
+  <p>Follow us on <a href="https://www.instagram.com/ixg.restaurant/" target="_blank" rel="noopener">Instagram</a> and <a href="https://www.facebook.com/ixgkandb" target="_blank" rel="noopener">Facebook</a>.</p>
+  <p>Alcohol is served only to guests aged 21 and over. Please don't drink and drive.</p>
+  <p class="sample-note">Photos are sample images from Unsplash. <a href="/admin">Staff sign-in</a></p>
+</footer>
+
+<div class="dock" aria-label="Quick actions" role="group">
+  <a data-call href="tel:+917829029405">Call</a>
+  <a href="https://www.google.com/maps/dir/?api=1&destination=15.836253,74.5065053" target="_blank" rel="noopener">Directions</a>
+  <a class="dock-main" href="#book">Book a table<span class="count" hidden></span></a>
+</div>
+<noscript><p class="notice">Turn on JavaScript to see the menu, or call us on +91 78290 29405.</p></noscript>
+<script src="/pour.js" defer></script>
+<script src="/app.js" defer></script>
+</body>
+</html>

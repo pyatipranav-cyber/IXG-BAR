@@ -1,0 +1,7 @@
+{
+  "name": "ixg-kitchen-and-bar",
+  "version": "1.0.0",
+  "private": true,
+  "engines": { "node": "22.x" },
+  "scripts": { "dev": "node dev.js" }
+}

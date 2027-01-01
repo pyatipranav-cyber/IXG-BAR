@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<title>Staff | IXG Kitchen & Bar</title>
+<link rel="icon" href="/icon.svg"><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/admin.css">
+</head>
+<body class="staff">
+<main id="login" hidden>
+  <form class="sign" id="login-form">
+    <h1>Staff sign-in</h1>
+    <label>Password<input id="pw" type="password" autocomplete="current-password" required></label>
+    <p class="msg" id="login-msg" role="alert"></p>
+    <button class="btn btn-green">Sign in</button>
+    <a href="/">Back to the website</a>
+  </form>
+</main>
+<div id="desk" hidden>
+  <header class="desk-bar">
+    <span class="logo">IXG</span>
+    <div class="tabs" role="group" aria-label="Sections">
+      <button type="button" data-tab="bookings">Bookings</button>
+      <button type="button" data-tab="menu">Menu</button>
+      <button type="button" data-tab="settings">Settings</button>
+    </div>
+    <button type="button" class="plain" id="logout">Sign out</button>
+  </header>
+  <main>
+    <p class="msg" id="msg" role="status"></p>
+    <section id="tab-bookings">
+      <div class="head"><h1 id="b-title">Today</h1>
+        <div class="seg" role="group" aria-label="Which bookings">
+          <button type="button" data-view="today">Today</button><button type="button" data-view="next">Upcoming</button><button type="button" data-view="past">Past</button>
+        </div></div>
+      <p id="b-sum"></p>
+      <ul class="bookings" id="b-list"></ul>
+    </section>
+    <section id="tab-menu" hidden>
+      <div class="head"><h1>Menu</h1><div class="row"><button type="button" class="btn btn-line" id="add">Add a dish</button><button type="button" class="btn btn-green" id="save-menu">Save menu</button></div></div>
+      <p>Leave a price empty to hide it. Switch a dish off when it runs out.</p>
+      <div id="dishes"></div>
+    </section>
+    <section id="tab-settings" hidden>
+      <div class="head"><h1>Settings</h1><button type="button" class="btn btn-green" id="save-settings">Save settings</button></div>
+      <div class="set">
+        <label>Phone for calls<input id="f-phone" type="tel"></label>
+        <label>WhatsApp number<input id="f-wa" type="tel"><small>Leave empty to hide every WhatsApp button.</small></label>
+        <label class="wide">Notice across the top of the website<input id="f-notice" maxlength="140"><small>For example: Closed on Monday for a private party.</small></label>
+        <label class="check"><input type="checkbox" id="f-on">Take table requests online</label>
+        <label class="check"><input type="checkbox" id="f-sample">Mark photos as samples. Untick this once every photo is your own.</label>
+      </div>
+      <h2>Opening hours</h2>
+      <p>Use the second pair for evenings. Leave a day empty if you are closed.</p>
+      <div id="f-hours"></div>
+    </section>
+  </main>
+</div>
+<script src="/admin.js" defer></script>
+</body>
+</html>

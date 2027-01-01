@@ -1,0 +1,45 @@
+{
+  "settings": {
+    "phone": "+917829029405",
+    "whatsapp": "",
+    "notice": "",
+    "bookingsOn": true,
+    "samplePhotos": true,
+    "hours": {
+      "0": [["11:00","15:30"],["19:00","23:00"]],
+      "1": [["11:00","15:30"],["19:00","23:00"]],
+      "2": [["11:00","15:30"],["19:00","23:00"]],
+      "3": [["11:00","15:30"],["19:00","23:00"]],
+      "4": [["11:00","15:30"],["19:00","23:00"]],
+      "5": [["11:00","15:30"],["19:00","23:00"]],
+      "6": [["11:00","23:00"]]
+    }
+  },
+  "menu": [
+    {"id":"sizzled-chilli-chicken","name":"Sizzled Chilli Chicken","cat":"Starters","diet":"nonveg","desc":"Chicken, peppers and onion in a hot chilli sauce.","img":"photo-1680359872590-12cd16c99dc4","price":"","on":true},
+    {"id":"butter-garlic-mushroom","name":"Butter Garlic Mushroom","cat":"Starters","diet":"veg","desc":"Button mushrooms tossed in butter and plenty of garlic.","img":"photo-1760731755984-442f86f9b744","price":"","on":true},
+    {"id":"gungbow-chicken","name":"Gungbow Chicken","cat":"Starters","diet":"nonveg","desc":"Sticky, dark and spicy. One guest called it a must-try.","img":"photo-1710508774177-7ac2f3492675","price":"","on":true},
+    {"id":"spring-rolls","name":"Spring Rolls","cat":"Starters","diet":"veg","desc":"Crisp rolls packed with vegetables.","img":"photo-1695712641569-05eee7b37b6d","price":"","on":true},
+    {"id":"momos","name":"Momos with Chilli Dip","cat":"Starters","diet":"veg","desc":"Folded dumplings with the chilli dip guests write about.","img":"photo-1534422298391-e4f8c172dddb","price":"","on":true},
+    {"id":"fried-chicken","name":"Fried Chicken","cat":"Starters","diet":"nonveg","desc":"Crunchy outside, juicy inside. Goes with anything cold.","img":"photo-1626645738196-c2a7c87a8f58","price":"","on":true},
+    {"id":"tangdi-kebab","name":"Murgh Tangdi Kebab","cat":"Tandoor","diet":"nonveg","desc":"Chicken drumsticks, marinated and charred.","img":"photo-1610057099443-fde8c4d50f91","price":"","on":true},
+    {"id":"tandoori-chicken","name":"Tandoori Chicken","cat":"Tandoor","diet":"nonveg","desc":"On the bone, straight from the tandoor.","img":"photo-1617692855027-33b14f061079","price":"","on":true},
+    {"id":"paneer-tikka","name":"Paneer Tikka","cat":"Tandoor","diet":"veg","desc":"Paneer and peppers with a proper char.","img":"photo-1567188040759-fb8a883dc6d8","price":"","on":true},
+    {"id":"chicken-kebab","name":"Chicken Kebab","cat":"Tandoor","diet":"nonveg","desc":"Skewered, smoky and made for sharing.","img":"photo-1599487488170-d11ec9c172f0","price":"","on":true},
+    {"id":"butter-chicken","name":"Butter Chicken","cat":"Mains","diet":"nonveg","desc":"Creamy tomato gravy. Order naan with it.","img":"photo-1603894584373-5ac82b2ae398","price":"","on":true},
+    {"id":"chicken-curry","name":"Chicken Curry","cat":"Mains","diet":"nonveg","desc":"Thick, spiced gravy with tender chicken.","img":"photo-1565557623262-b51c2513a641","price":"","on":true},
+    {"id":"paneer-curry","name":"Paneer Curry","cat":"Mains","diet":"veg","desc":"Soft paneer in a rich orange gravy.","img":"photo-1631452180519-c014fe946bc7","price":"","on":true},
+    {"id":"mushroom-soup","name":"Mushroom Soup","cat":"Mains","diet":"veg","desc":"A warm start before the starters.","img":"photo-1603105037880-880cd4edfb0d","price":"","on":true},
+    {"id":"biryani","name":"Chicken Biryani","cat":"Rice and breads","diet":"nonveg","desc":"Long-grain rice, spiced chicken, fried onions.","img":"photo-1589302168068-964664d93dc0","price":"","on":true},
+    {"id":"chicken-fried-rice","name":"Chicken Fried Rice","cat":"Rice and breads","diet":"nonveg","desc":"Tossed hot in the wok.","img":"photo-1603133872878-684f208fb84b","price":"","on":true},
+    {"id":"garlic-naan","name":"Garlic Naan","cat":"Rice and breads","diet":"veg","desc":"Blistered, buttery, gone in a minute.","img":"photo-1756821752957-00bfcadc3748","price":"","on":true},
+    {"id":"laccha-paratha","name":"Laccha Paratha","cat":"Rice and breads","diet":"veg","desc":"Flaky layers for mopping up gravy.","img":"photo-1750190624221-fdbd17f40eda","price":"","on":true},
+    {"id":"caramel-custard","name":"Caramel Custard","cat":"Desserts","diet":"egg","desc":"Wobbly, golden and sitting in its own caramel.","img":"photo-1702728109878-c61a98d80491","price":"","on":true},
+    {"id":"ice-cream","name":"Ice Cream Sundae","cat":"Desserts","diet":"veg","desc":"Cold, tall and not really for sharing.","img":"photo-1563805042-7684c019e1cb","price":"","on":true},
+    {"id":"mocktails","name":"Mocktails","cat":"Mocktails","diet":"veg","desc":"Fruit, mint and ice. Guests rate these highly.","img":"photo-1551024709-8f23befc6f87","price":"","on":true},
+    {"id":"beer","name":"Chilled Beer","cat":"Bar","diet":"bar","desc":"Served properly cold.","img":"photo-1608270586620-248524c67de9","price":"","on":true},
+    {"id":"cocktails","name":"Cocktails","cat":"Bar","diet":"bar","desc":"Ask the bar what is good tonight.","img":"photo-1514362545857-3bc16c4c7d1b","price":"","on":true},
+    {"id":"spirits","name":"Spirits","cat":"Bar","diet":"bar","desc":"Neat, on the rocks or with a mixer.","img":"photo-1470337458703-46ad1756a187","price":"","on":true},
+    {"id":"wine","name":"Wine","cat":"Bar","diet":"bar","desc":"By the glass or the bottle.","img":"photo-1510812431401-41d2bd2722f3","price":"","on":true}
+  ]
+}
